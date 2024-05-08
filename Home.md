@@ -2,10 +2,9 @@ Welcome to the astr5470_nbody wiki!
 
 
 Hermite scheme is a high order scheme often used for N-body integration of star clusters (Makino, 1992). In the Hermite scheme, accelerations $\textbf{a}_0$ are calculated by equation \ref{eqn:acceleration}, and their derivatives are calculated by:
-\begin{equation}
+$$
     \dot{\textbf{a}}_0 = \sum_{j \neq i} G m_j \left[ \frac{\textbf{V}_{ij}}{R_{ij}^3} - 3 \frac{\textbf{V}_{ij} \cdot \textbf{R}_{ij}}{R_{ij}^5} \right]
-    \label{eqn:acceleration_derivative}
-\end{equation}
+$$
 where, $G$ is the universal gravitational constant, $\textbf{R}_{ij} = \textbf{r}_i − \textbf{r}_j$ , $\textbf{V}_{ij} = \textbf{v}_i − \textbf{v}_j$ , $R_{ij} = |\textbf{R}_{ij}|$ and  $V_{ij} = |\textbf{V}_{ij}|$. Then, we make a first low-order prediction for the position and velocity of the particle $i$ at time $t = t_1 = t_0 +\Delta t$, where $\Delta t$ is the time step, given by
 \begin{eqnarray}
     &\textbf{x}_p (t) = \frac{1}{6} (t-t_0)^3 \dot{\textbf{a}}_0 + \frac{1}{2} (t-t_0)^2 \textbf{a}_0 + (t-t_0) \textbf{v} + \textbf{x} \nonumber \\ 
