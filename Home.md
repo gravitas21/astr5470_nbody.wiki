@@ -1,7 +1,7 @@
 Welcome to the astr5470_nbody wiki!
 
 
-Hermite scheme is a high order scheme often used for N-body integration of star clusters \cite{Makino1992PASJ...44..141M}. In the Hermite scheme, accelerations $\textbf{a}_0$ are calculated by equation \ref{eqn:acceleration}, and their derivatives are calculated by:
+Hermite scheme is a high order scheme often used for N-body integration of star clusters (Makino, 1992). In the Hermite scheme, accelerations $\textbf{a}_0$ are calculated by equation \ref{eqn:acceleration}, and their derivatives are calculated by:
 \begin{equation}
     \dot{\textbf{a}}_0 = \sum_{j \neq i} G m_j \left[ \frac{\textbf{V}_{ij}}{R_{ij}^3} - 3 \frac{\textbf{V}_{ij} \cdot \textbf{R}_{ij}}{R_{ij}^5} \right]
     \label{eqn:acceleration_derivative}
