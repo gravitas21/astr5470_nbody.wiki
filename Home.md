@@ -23,13 +23,12 @@ $`\textbf{v}_p (t) = \frac{1}{2} (t-t_0)^2 \dot{\textbf{a}}_0 + (t-t_0) \textbf{
 
 where subscript $`p`$ denotes that these are predictions. Next, we use these new predicted positions to calculate accelerations and their derivatives for all of the particles at time $`t=t_1`$, denoted by $`\textbf{a}_1`$ and $`\dot{\textbf{a}}_1`$ using equations 2 and 3. We use the previous and new values for accelerations and derivatives to obtain their higher order derivatives by following equations 4:
 
-$`\frac{1}{2} a^{(2)} &= -3 \frac{\textbf{a}_0 - \textbf{a}_1}{(t-t_0)^2} + \frac{2\dot{\textbf{a}}_0 + \dot{\textbf{a}_1}} {(t-t_0)} `$
+$`\frac{1}{2} a^{(2)} = -3 \frac{\textbf{a}_0 - \textbf{a}_1}{(t-t_0)^2} + \frac{2\dot{\textbf{a}}_0 + \dot{\textbf{a}_1}} {(t-t_0)} `$
 
-$`\frac{1}{6} a^{(3)} &= 2 \frac{\textbf{a}_0 - \textbf{a}_1}{(t-t_0)^3} + \frac{\dot{\textbf{a}}_0 + \dot{\textbf{a}_1}} {(t-t_0)^2} `$
+$`\frac{1}{6} a^{(3)} = 2 \frac{\textbf{a}_0 - \textbf{a}_1}{(t-t_0)^3} + \frac{\dot{\textbf{a}}_0 + \dot{\textbf{a}_1}} {(t-t_0)^2} `$
 
-Finally, in Hermite integration scheme, we finish the timestep by correcting the lower order prediction for the positions and velocities to a higher order:
-\begin{eqnarray}
-    &\textbf{x} (t) = \textbf{x}_p (t) + \frac{1}{24} (t-t_0)^4 \textbf{a}^{(2)}_0 + \frac{1}{120} (t-t_0)^5 \textbf{a}^{(3)}_0 \nonumber \\ 
-    &\textbf{v} (t) = \textbf{v}_p (t) + \frac{1}{6} (t-t_0)^3 \textbf{a}^{(2)}_0 + \frac{1}{24} (t-t_0)^4 \textbf{a}^{(3)}_0 
-    \label{eqn:higherordercorrection}
-\end{eqnarray}
+Finally, in Hermite integration scheme, we finish the timestep by correcting the lower order prediction for the positions and velocities to a higher order, equation 5:
+
+$`\textbf{x} (t) = \textbf{x}_p (t) + \frac{1}{24} (t-t_0)^4 \textbf{a}^{(2)}_0 + \frac{1}{120} (t-t_0)^5 \textbf{a}^{(3)}_0 `$
+ 
+$`\textbf{v} (t) = \textbf{v}_p (t) + \frac{1}{6} (t-t_0)^3 \textbf{a}^{(2)}_0 + \frac{1}{24} (t-t_0)^4 \textbf{a}^{(3)}_0 `$
