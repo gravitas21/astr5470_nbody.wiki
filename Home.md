@@ -4,7 +4,7 @@ Welcome to the astr5470_nbody wiki!
 
 In N-body simulations, each particle's motion is subject to the combined forces from all other particles. For each particle $i$, the resultant acceleration due to forces exerted by the rest of $N-1$ particles is given by equation 1:
 
-$`\dot\dot{\textbf{r}}_i = \sum_{j \neq i} \frac{G m_j (\textbf{r}_i - \textbf{r}_j)}{(\textbf{r}_i - \textbf{r}_j)^3}`$
+$`\ddot{\textbf{r}}_i = \sum_{j \neq i} \frac{G m_j (\textbf{r}_i - \textbf{r}_j)}{(\textbf{r}_i - \textbf{r}_j)^3}`$
 
 ## Hermite scheme
 
