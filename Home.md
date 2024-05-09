@@ -37,4 +37,4 @@ $`\textbf{v} (t) = \textbf{v}_p (t) + \frac{1}{6} (t-t_0)^3 \textbf{a}^{(2)}_0 +
 
 ## Tests
 
-The first test checks the time reversal (a)symmetry of the N-body integrators implemented in this code. Time reversible means the forward and backward integrations of the orbit would trace the same points, but in reverse. The integrator `leapfrog` is reversible whereas `rk4`, `hermite` and `euler` are not time-reversible. 
+The first test checks the time reversal (a)symmetry of the N-body integrators implemented in this code. Time reversible means the forward and backward integrations of the orbit would trace the same points, but in reverse. The integrator `leapfrog` is time-reversible whereas `rk4`, `hermite` and `euler` are not time-reversible. 
