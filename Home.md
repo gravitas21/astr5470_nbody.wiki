@@ -44,3 +44,8 @@ The second test checks whether the saved orbits match the simulated orbits.
 The third test checks whether the total energy of the system is conserved. 
 
 User can run the tests by executing `python3 tests.py` in the folder of the repository. 
+
+
+## Code Setup and Further Developments
+
+The `nbody.py` file is the central script that the user calls to run the program. It calls functions from `setup.py` which read the input parameters and run the integration using integrations defined in `integrators.py`. The output functions are located in `outputs.py`. Further developments to the code will include implementation of moons around the planets, application to stellar associations (`N ~ 100`) using the `hermite` integrator, and making the code faster using parallelization.  
